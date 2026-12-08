@@ -1,0 +1,7 @@
+descricao;valor;tipo;data;categoria
+Venda de bolo;150,00;Receita;05/11/2026;Vendas
+Pagamento de cliente;850,00;Receita;10/11/2026;Serviços prestados
+Aluguel da loja;800,00;Despesa;01/11/2026;Aluguel
+Anúncios no Instagram;200,00;Despesa;12/11/2026;Marketing
+Imposto mensal;120,50;Despesa;15/11/2026;Impostos
+Venda sem categoria;90,00;Receita;18/11/2026;

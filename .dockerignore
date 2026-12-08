@@ -1,0 +1,10 @@
+# Não enviar para o contexto de build do Docker: pastas de build locais
+# (bin/obj) do Windows quebram o restore dentro da imagem e causam
+# o erro NETSDK1064 no `dotnet publish --no-restore`.
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+.git/
+.vs/
+*.user

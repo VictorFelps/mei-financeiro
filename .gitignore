@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs e SO
+*.log
+.DS_Store
+Thumbs.db
+
+# Docker
+postgres_data/
+
+# Segredos locais (nunca commitar)
+.env
+appsettings.Local.json
+
+# TypeScript incremental
+*.tsbuildinfo

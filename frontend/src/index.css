@@ -1,0 +1,507 @@
+/* MEI Financeiro — visual moderno, verde como cor principal. */
+
+:root {
+  --verde: #16a34a;
+  --verde-escuro: #15803d;
+  --verde-claro: #dcfce7;
+  --verde-fundo: #f0fdf4;
+  --texto: #1a2e22;
+  --texto-mudo: #64748b;
+  --borda: #dbe5df;
+  --fundo: #f3f6f4;
+  --cartao: #ffffff;
+  --vermelho: #b91c1c;
+  --vermelho-claro: #fee2e2;
+  --amarelo-claro: #fef3c7;
+  --amarelo-escuro: #92400e;
+  --raio: 12px;
+  --sombra: 0 1px 3px rgb(0 0 0 / 0.08), 0 4px 12px rgb(0 0 0 / 0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+.app {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+/* ---------- Cabeçalho ---------- */
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  margin: 0 -16px 8px;
+  background: linear-gradient(135deg, #166534, var(--verde));
+  color: #fff;
+  border-radius: 0 0 16px 16px;
+  box-shadow: var(--sombra);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.marca-simbolo {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgb(255 255 255 / 0.18);
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+
+.marca-subtitulo {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+.header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.header nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.header nav a:hover {
+  background: rgb(255 255 255 / 0.15);
+}
+
+.header nav a.active {
+  background: #fff;
+  color: var(--verde-escuro);
+}
+
+.conteudo {
+  padding-top: 16px;
+}
+
+.rodape {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--borda);
+  color: var(--texto-mudo);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* ---------- Títulos e textos ---------- */
+
+.titulo-pagina {
+  margin-bottom: 20px;
+}
+
+.titulo-pagina h2 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.titulo-pagina p {
+  margin: 4px 0 0;
+}
+
+h3 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.texto-mudo {
+  color: var(--texto-mudo);
+}
+
+.carregando {
+  color: var(--texto-mudo);
+}
+
+/* ---------- Cartões ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 18px;
+  box-shadow: var(--sombra);
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--texto-mudo);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.card strong {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.card-destaque {
+  background: var(--verde-fundo);
+  border-top: 4px solid var(--verde);
+}
+
+.positivo {
+  color: var(--verde-escuro);
+}
+
+.negativo {
+  color: var(--vermelho);
+}
+
+/* ---------- Formulários ---------- */
+
+form {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 18px;
+  margin-bottom: 24px;
+  box-shadow: var(--sombra);
+}
+
+.form-transacao h3 {
+  font-size: 1.05rem;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--texto);
+}
+
+.grade-form,
+.grade-filtros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+}
+
+.grade-form label,
+.grade-filtros label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--texto-mudo);
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #cbd5d1;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--texto);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--verde);
+  box-shadow: 0 0 0 3px rgb(22 163 74 / 0.2);
+}
+
+input[type='file'] {
+  padding: 8px;
+}
+
+button {
+  background: var(--verde);
+  color: #fff;
+  border-color: var(--verde);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+button:hover:not(:disabled) {
+  background: var(--verde-escuro);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+button.secundario {
+  background: #fff;
+  color: var(--texto);
+  border-color: #cbd5d1;
+}
+
+button.secundario:hover:not(:disabled) {
+  background: #f1f5f2;
+}
+
+button.perigo {
+  background: #fff;
+  color: var(--vermelho);
+  border-color: #fecaca;
+}
+
+button.perigo:hover {
+  background: #fef2f2;
+}
+
+.acoes-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+/* ---------- Filtros ---------- */
+
+.filtros {
+  margin-bottom: 20px;
+}
+
+.filtros .grade-filtros {
+  align-items: end;
+}
+
+/* ---------- Navegação de mês ---------- */
+
+.navegacao-mes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.navegacao-mes strong {
+  min-width: 180px;
+  text-align: center;
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+
+/* ---------- Tabelas ---------- */
+
+.tabela-responsiva {
+  overflow-x: auto;
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  margin-bottom: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--cartao);
+}
+
+th,
+td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e8efeb;
+  text-align: left;
+  vertical-align: middle;
+}
+
+thead th {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--texto-mudo);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: #f8faf9;
+}
+
+tbody tr:hover {
+  background: #f8faf9;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+td.valor,
+th.valor {
+  text-align: right;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.acoes-linha {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.acoes-linha button {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Selos (badges) ---------- */
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge-receita,
+.badge-importar {
+  background: var(--verde-claro);
+  color: #166534;
+}
+
+.badge-despesa {
+  background: var(--vermelho-claro);
+  color: #991b1b;
+}
+
+.badge-duplicada {
+  background: var(--amarelo-claro);
+  color: var(--amarelo-escuro);
+}
+
+.badge-erro {
+  background: var(--vermelho-claro);
+  color: #991b1b;
+}
+
+/* ---------- Importação de CSV ---------- */
+
+.bloco-importacao {
+  margin-top: 8px;
+}
+
+.bloco-importacao code {
+  background: #f1f5f2;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 0.85rem;
+}
+
+.linha-importacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.resumo-importacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.acoes-importacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+/* ---------- Mensagens e estados vazios ---------- */
+
+.erro {
+  color: var(--vermelho);
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 0 0 16px;
+}
+
+.sucesso {
+  color: #166534;
+  background: var(--verde-fundo);
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 0 0 16px;
+}
+
+.vazio {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  text-align: center;
+  padding: 32px 16px;
+  border: 2px dashed var(--borda);
+  border-radius: var(--raio);
+  color: var(--texto-mudo);
+  margin-bottom: 24px;
+}
+
+/* ---------- Responsivo ---------- */
+
+@media (max-width: 640px) {
+  .header {
+    margin: 0 -16px 8px;
+    padding: 16px;
+  }
+
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  .marca-subtitulo {
+    display: none;
+  }
+
+  .card strong {
+    font-size: 1.3rem;
+  }
+
+  th,
+  td {
+    padding: 10px 8px;
+  }
+}
